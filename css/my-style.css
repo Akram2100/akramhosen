@@ -1,0 +1,89 @@
+/* ===== MY CUSTOM CSS (written by Hosen Akram) =====
+   This file is NEW. It is loaded after the template's style.css,
+   so my rules here change the look of the template. */
+
+/* 1) New colours: blueprint blue instead of the template's green */
+body {
+	background: #1d4e89;
+	color: #22303c;
+}
+#header h1 a {
+	color: #ffffff;
+}
+#header h1 a span,
+#header ul#navigation li a {
+	color: #cfe0f5;
+}
+#header ul#navigation li.current a,
+#header ul#navigation li a:hover {
+	color: #f5b700;
+}
+#header ul#navigation li ul li {
+	background: #1d4e89;
+}
+#body > h2,
+#body div#tagline h1,
+#body div#tagline p {
+	color: #1d4e89;
+}
+#body div#tagline p {
+	font-size: 40px;
+	line-height: 50px;
+}
+#footer div span {
+	color: #f5b700;
+}
+#footer div p {
+	color: #cfe0f5;
+}
+#body form input#send {
+	background: #1d4e89;
+	color: #ffffff;
+	width: 120px;
+}
+p a {
+	color: #1d4e89;
+}
+
+/* 2) Boxes on the home page (index.html) */
+.clear {
+	clear: both;
+}
+.my-box {
+	border: 3px dashed #1d4e89;
+	background: #fff6d5;
+	border-radius: 10px;
+	padding: 15px 20px;
+	margin: 20px 0;
+}
+.my-box h3 {
+	margin: 0 0 10px;
+	color: #1d4e89;
+}
+.my-box input,
+.my-box select,
+.my-box button {
+	font-size: 16px;
+	padding: 6px;
+	margin: 5px 5px 5px 0;
+}
+.my-box button {
+	background: #f5b700;
+	border: 2px solid #1d4e89;
+	border-radius: 6px;
+	cursor: pointer;
+}
+.my-box button:hover {
+	background: #1d4e89;
+	color: #ffffff;
+}
+#result {
+	font-size: 20px;
+	font-weight: bold;
+	color: #c0392b;
+}
+.template-link {
+	font-size: 18px;
+	font-weight: bold;
+	color: #c0392b;
+}
