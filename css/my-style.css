@@ -87,3 +87,19 @@ p a {
 	font-weight: bold;
 	color: #c0392b;
 }
+
+/* 3) Home page picture: show the whole building, not a thin strip */
+#body div#tagline {
+	float: none;
+	margin: 30px auto 0;
+	max-width: none;
+}
+#body img.home-photo {
+	display: block;
+	width: 100%;
+	max-width: 800px;
+	height: auto;
+	margin: 30px auto 0;
+	border: 3px solid #1d4e89;
+	border-radius: 10px;
+}
